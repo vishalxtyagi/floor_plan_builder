@@ -1,11 +1,15 @@
 name: floor_plan_builder
-description: A Flutter package for building floor plans with tables.
-version: 0.0.1
+description: >-
+  A modern, production-grade interactive layout engine for Flutter.
+  Build editable floor plans with tables, chairs, walls, doors and
+  custom objects. Supports drag, resize, rotate, JSON serialisation,
+  grid snapping, zoom/pan and a flexible builder pattern.
+version: 1.0.0
 homepage: https://github.com/vishalxtyagi/floor_plan_builder
 
 environment:
   sdk: '>=3.4.3 <4.0.0'
-  flutter: ">=1.17.0"
+  flutter: ">=3.22.0"
 
 dependencies:
   flutter:
