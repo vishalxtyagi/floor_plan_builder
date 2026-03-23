@@ -7,15 +7,15 @@ class TableWidget extends StatefulWidget {
   final Map<String, String>? svgData;
   final Function(TableModel) onTap;
 
-  const TableWidget(
-      {Key? key,
-      required this.table,
-      required this.svgData,
-      required this.onTap})
-      : super(key: key);
+  const TableWidget({
+    super.key,
+    required this.table,
+    required this.svgData,
+    required this.onTap,
+  });
 
   @override
-  _TableWidgetState createState() => _TableWidgetState();
+  State<TableWidget> createState() => _TableWidgetState();
 }
 
 class _TableWidgetState extends State<TableWidget> {
@@ -55,7 +55,7 @@ class _TableWidgetState extends State<TableWidget> {
               top: 0,
               child: Container(
                 alignment: Alignment.center,
-                padding: EdgeInsets.all(4),
+                padding: const EdgeInsets.all(4),
                 child: Text(
                   widget.table.name,
                   style: TextStyle(
